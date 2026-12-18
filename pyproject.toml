@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "opicalc"
+version = "1.0.1"
+description = "Official zero-dependency Python SDK for the OpiCalc Clinical & Drug API (drug monographs, interaction screening, clinical calculators, and guidelines)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [
+  { name = "OpiCalc", email = "opicalcsupport@gmail.com" }
+]
+keywords = ["opicalc", "drug-interactions", "clinical-calculators", "pharmacology", "medical-api", "guidelines"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Healthcare Industry",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://www.opicalc.com/developers/docs"
+Documentation = "https://www.opicalc.com/developers/docs"
+Repository = "https://github.com/jjingofarouk/opicalc-python"
