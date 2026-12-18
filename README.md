@@ -1,5 +1,15 @@
 # `opicalc` — Python SDK
 
+## Install the 1.0.1 GitHub release
+
+The release includes an installable artifact and SHA-256 checksums. Registry releases are published separately.
+
+```bash
+python -m pip install https://github.com/jjingofarouk/opicalc-python/releases/download/v1.0.1/opicalc-1.0.1-py3-none-any.whl
+```
+
+[View release and checksums](https://github.com/jjingofarouk/opicalc-python/releases/tag/v1.0.1)
+
 Official zero-dependency Python client for the **OpiCalc Clinical & Drug API**.
 
 - **7,953+ structured drug monographs**
