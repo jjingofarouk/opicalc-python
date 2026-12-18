@@ -78,3 +78,7 @@ MIT — [OpiCalc](https://www.opicalc.com)
 ## Clinical and data-use scope
 
 Calculator API responses include a source reference, limitations, and `clinical_validation_status: "not_independently_validated"`. Verify formulas, units, populations and local guidance before clinical use. Use synthetic examples while evaluating. Do not send patient data unless your organization has separately confirmed the applicable data rights, privacy terms and deployment safeguards. Keep API keys in server-side environment variables; do not place live keys in browser or mobile code.
+
+## Laboratory and imaging examples
+
+Run the [synthetic Python laboratory and quantitative imaging examples](./examples/quantitative-workflows/README.md).
