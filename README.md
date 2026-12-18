@@ -17,7 +17,7 @@ Official zero-dependency Python client for the **OpiCalc Clinical & Drug API**.
 - **1,602+ calculator pages** in the searchable catalog, including **161 server-side compute implementations**
 - **National & society clinical guidelines** search
 
-Get a free API key (1,000 requests/month) at [opicalc.com/developers](https://www.opicalc.com/developers?utm_source=pypi&utm_medium=developer_referral&utm_campaign=api_sdk_release_2026q4&utm_content=python_readme).
+Get a free API key (1,000 requests/month) at [opicalc.com/developers](https://www.opicalc.com/developers/sandbox?utm_source=github&utm_medium=developer_referral&utm_campaign=api_sdk_release_2026q4&utm_content=python_readme#dashboard).
 
 ## Installation
 
