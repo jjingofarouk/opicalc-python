@@ -82,3 +82,7 @@ Calculator API responses include a source reference, limitations, and `clinical_
 ## Laboratory and imaging examples
 
 Run the [synthetic Python laboratory and quantitative imaging examples](./examples/quantitative-workflows/README.md).
+
+## Agent framework examples
+
+Register OpiCalc tools with [LangChain, LlamaIndex, OpenAI Agents or Pydantic AI](./examples/agent-frameworks/README.md).
