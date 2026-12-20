@@ -12,6 +12,8 @@ Install the OpiCalc SDK and one framework in a virtual environment. Set `OPICALC
 | LlamaIndex | `python -m pip install opicalc llama-index-core` | `python llamaindex_example.py` |
 | OpenAI Agents SDK | `python -m pip install opicalc openai-agents` | `python openai_agents_example.py` |
 | Pydantic AI | `python -m pip install opicalc pydantic-ai-slim` | `python pydantic_ai_example.py` |
+| Google ADK | `python -m pip install opicalc google-adk` | `python google_adk_example.py` |
+| Semantic Kernel | `python -m pip install opicalc semantic-kernel` | `python semantic_kernel_example.py` |
 
 For an explicit synthetic API call, import `search_drugs` from `opicalc_tools` and call `search_drugs("amoxicillin")`. Some endpoints require a paid plan or credits. The framework examples themselves do not need model-provider keys.
 
@@ -20,3 +22,5 @@ For an explicit synthetic API call, import `search_drugs` from `opicalc_tools` a
 Keep keys on your server. Use synthetic inputs for evaluation and avoid sending patient identifiers. Review the [API data-handling page](https://www.opicalc.com/developers/data-handling) and your organization's privacy requirements before production use. Reference results require appropriate clinical review and are not a substitute for professional judgment. Handle `OpiCalcError` from the SDK in your application and apply your own authorization and rate limits to agent tools.
 
 See the [developer documentation](https://www.opicalc.com/developers/docs) for endpoint details.
+
+For offline registration tests, run `python -m unittest test_extended_frameworks.FrameworkRegistrationTests.test_google_adk` in the Google ADK environment and `python -m unittest test_extended_frameworks.FrameworkRegistrationTests.test_semantic_kernel` in the Semantic Kernel environment. Separate environments avoid dependency conflicts. The examples do not configure or invoke a model.
